@@ -54,10 +54,10 @@ I'm a **Lead Frontend Engineer** with a strong full-stack background, passionate
 ### What I Build
 
 ```
-🖼️  Canvas & Creative Tools     —  Fabric.js, HTML5 Canvas, interactive editors
-🤖  AI-Powered Applications     —  Agents, RAG pipelines, LLM integrations
 ⚡  High-Performance UIs        —  React, Next.js, Vue, Nuxt with SSR/SSG
+🖼️  Canvas & Creative Tools     —  Fabric.js, Konva.js, HTML5 Canvas, interactive editors
 🔗  Scalable APIs               —  NestJS, FastAPI, microservices architecture
+🤖  AI-Powered Applications     —  Agents, RAG pipelines, LLM integrations
 ```
 
 ---
